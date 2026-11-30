@@ -5,10 +5,6 @@ RoundNumber,Country,Location,OfficialEventName,EventDate,EventName,EventFormat,F
 0,Bahrain,Bahrain,FORMULA 1 ARAMCO PRE-SEASON TESTING 2 2026,2026-02-20,Pre-Season Testing,testing,True,1,Practice 1,2026-02-18 10:00:00+03:00,2026-02-18 07:00:00
 0,Bahrain,Bahrain,FORMULA 1 ARAMCO PRE-SEASON TESTING 2 2026,2026-02-20,Pre-Season Testing,testing,True,2,Practice 2,2026-02-19 10:00:00+03:00,2026-02-19 07:00:00
 0,Bahrain,Bahrain,FORMULA 1 ARAMCO PRE-SEASON TESTING 2 2026,2026-02-20,Pre-Season Testing,testing,True,3,Practice 3,2026-02-20 10:00:00+03:00,2026-02-20 07:00:00
-0,Bahrain,Bahrain,FORMULA 1 ARAMCO PRE-SEASON TESTING 1 2026,2026-02-13,Pre-Season Testing,testing,True,4,None,,
-0,Bahrain,Bahrain,FORMULA 1 ARAMCO PRE-SEASON TESTING 1 2026,2026-02-13,Pre-Season Testing,testing,True,5,None,,
-0,Bahrain,Bahrain,FORMULA 1 ARAMCO PRE-SEASON TESTING 2 2026,2026-02-20,Pre-Season Testing,testing,True,4,None,,
-0,Bahrain,Bahrain,FORMULA 1 ARAMCO PRE-SEASON TESTING 2 2026,2026-02-20,Pre-Season Testing,testing,True,5,None,,
 1,Australia,Melbourne,FORMULA 1 QATAR AIRWAYS AUSTRALIAN GRAND PRIX 2026,2026-03-08,Australian Grand Prix,conventional,True,1,Practice 1,2026-03-06 12:30:00+11:00,2026-03-06 01:30:00
 1,Australia,Melbourne,FORMULA 1 QATAR AIRWAYS AUSTRALIAN GRAND PRIX 2026,2026-03-08,Australian Grand Prix,conventional,True,2,Practice 2,2026-03-06 16:00:00+11:00,2026-03-06 05:00:00
 1,Australia,Melbourne,FORMULA 1 QATAR AIRWAYS AUSTRALIAN GRAND PRIX 2026,2026-03-08,Australian Grand Prix,conventional,True,3,Practice 3,2026-03-07 12:30:00+11:00,2026-03-07 01:30:00
