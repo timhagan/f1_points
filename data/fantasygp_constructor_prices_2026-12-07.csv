@@ -1,0 +1,12 @@
+EntityType,Name,NameKey,Price,ScrapedAtUtc
+constructor,Red Bull,red_bull,24.6,2026-12-07T22:31:54.568425+00:00
+constructor,Mercedes,mercedes,24.2,2026-12-07T22:31:54.568425+00:00
+constructor,Ferrari,ferrari,21.2,2026-12-07T22:31:54.568425+00:00
+constructor,Alpine,alpine,9.7,2026-12-07T22:31:54.568425+00:00
+constructor,McLaren,mclaren,22.3,2026-12-07T22:31:54.568425+00:00
+constructor,Aston Martin,aston_martin,5.0,2026-12-07T22:31:54.568425+00:00
+constructor,Audi,audi,8.2,2026-12-07T22:31:54.568425+00:00
+constructor,Racing Bulls,racing_bulls,12.1,2026-12-07T22:31:54.568425+00:00
+constructor,Williams,williams,7.1,2026-12-07T22:31:54.568425+00:00
+constructor,Haas,haas,7.3,2026-12-07T22:31:54.568425+00:00
+constructor,Cadillac,cadillac,4.9,2026-12-07T22:31:54.568425+00:00
